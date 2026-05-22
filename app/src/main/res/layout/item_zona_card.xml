@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    app:cardCornerRadius="@dimen/card_radius_small"
+    app:cardElevation="1dp"
+    app:strokeColor="@color/border_card"
+    app:strokeWidth="1dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="14dp">
+
+        <TextView
+            android:id="@+id/zonaNombre"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Cliente / Zona"
+            android:textColor="@color/text_primary"
+            android:textSize="@dimen/card_text"
+            android:textStyle="bold"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/zonaTipoChip"
+            android:layout_marginEnd="12dp" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/zonaTipoChip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_secondary"
+            app:chipMinHeight="24dp"
+            android:text="tipo"
+            app:chipBackgroundColor="@color/colorPendiente"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <TextView
+            android:id="@+id/zonaM2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:text="Planta / m²"
+            android:textColor="@color/text_secondary"
+            android:textSize="@dimen/subtitle_text"
+            app:layout_constraintTop_toBottomOf="@id/zonaNombre"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="6dp" />
+
+        <View
+            android:id="@+id/progressBarFake"
+            android:layout_width="0dp"
+            android:layout_height="4dp"
+            android:background="@color/accent_teal"
+            app:layout_constraintTop_toBottomOf="@id/zonaM2"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="10dp" />
+
+        <com.google.android.material.chip.Chip
+            android:id="@+id/estadoChip"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/badge_en_curso_text"
+            app:chipBackgroundColor="@color/badge_en_curso_bg"
+            android:text="Pendiente"
+            app:layout_constraintTop_toBottomOf="@id/progressBarFake"
+            app:layout_constraintStart_toStartOf="parent"
+            android:layout_marginTop="10dp" />
+
+        <Button
+            android:id="@+id/iniciarButton"
+            android:layout_width="0dp"
+            android:layout_height="@dimen/button_height"
+            android:background="@drawable/btn_primary"
+            android:textAllCaps="false"
+            android:text="Iniciar"
+            android:textColor="@color/white"
+            android:textSize="@dimen/card_text"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toEndOf="@id/estadoChip"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/estadoChip"
+            android:layout_marginStart="12dp" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>
+

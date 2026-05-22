@@ -1,0 +1,26 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+.DS_Store
+/build
+**/build/
+.kotlin/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Node (cora-web, cora-dashboard, scripts)
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+# Secretos y entorno local
+.env
+.env.local
+.env.production
+!**/.env*.example
+firebase-service-account.json
+**/firebase-service-account.json

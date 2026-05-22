@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1014986063424",
+    "project_id": "piam0de",
+    "storage_bucket": "piam0de.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1014986063424:android:916353f55fb0c20f9ba9a5",
+        "android_client_info": {
+          "package_name": "com.example.piam0de"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD4mT0_Ri7LRtvhAMkfAgsicU5bZs5rlrk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

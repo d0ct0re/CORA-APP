@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="cached_images" path="temp/" />
+    <external-files-path name="images" path="Pictures/" />
+    <!-- Capturas CORA (subcarpeta de Pictures del app-specific external storage) -->
+    <external-files-path name="cora_capturas" path="Pictures/CORA/capturas/" />
+</paths>
+

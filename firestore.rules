@@ -1,0 +1,73 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    function operarioDoc() {
+      return get(/databases/$(database)/documents/operarios/$(request.auth.uid));
+    }
+
+    function isGerente() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/operarios/$(request.auth.uid))
+        && operarioDoc().data.rol == 'gerente';
+    }
+
+    match /operarios/{uid} {
+      allow read: if request.auth != null && (request.auth.uid == uid || isGerente());
+      allow write: if request.auth != null && (request.auth.uid == uid || isGerente());
+    }
+
+    match /usuarios/{uid} {
+      allow read: if request.auth != null && (request.auth.uid == uid || isGerente());
+      allow write: if isGerente();
+    }
+
+    match /turnos/{turnoId} {
+      allow read: if request.auth != null && (
+        resource.data.operarioId == request.auth.uid || isGerente()
+      );
+      allow create: if request.auth != null && (
+        request.resource.data.operarioId == request.auth.uid || isGerente()
+      );
+      allow update: if request.auth != null && (
+        resource.data.operarioId == request.auth.uid || isGerente()
+      );
+    }
+
+    match /zonas/{zonaId} {
+      allow read: if request.auth != null;
+      allow create, update: if request.auth != null && isGerente();
+    }
+
+    match /registros/{registroId} {
+      allow read: if request.auth != null && (
+        resource.data.operarioId == request.auth.uid || isGerente()
+      );
+      allow create: if request.auth != null &&
+        request.resource.data.operarioId == request.auth.uid;
+      allow update: if isGerente();
+      allow delete: if false;
+    }
+
+    match /tiempos_historicos/{docId} {
+      allow read: if request.auth != null;
+      allow create, update: if isGerente();
+    }
+
+    match /proyectos/{proyectoId} {
+      allow read: if request.auth != null;
+      allow create, update: if isGerente();
+    }
+
+    match /asignaciones/{asignacionId} {
+      allow read: if request.auth != null && (
+        resource.data.operarioId == request.auth.uid || isGerente()
+      );
+      allow create: if isGerente();
+      allow delete: if isGerente();
+      allow update: if request.auth != null && (
+        resource.data.operarioId == request.auth.uid || isGerente()
+      );
+    }
+  }
+}

@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">CORA</string>
+    <string name="app_full_name">Control Operativo Real-time Assistant</string>
+    <string name="notification_channel_cronometro_name">Limpieza en curso</string>
+    <string name="notification_channel_cronometro_desc">Cronómetro del servicio de limpieza</string>
+    <string name="notification_cronometro_title">CORA — limpieza en progreso</string>
+    <string name="notification_cronometro_text">Tiempo: %1$s</string>
+    <string name="mi_perfil">Mi perfil</string>
+    <string name="datos_personales">Datos personales</string>
+    <string name="trabajo_esperado_perfil">Trabajo esperado (según tu perfil)</string>
+    <string name="cd_volver">Volver</string>
+    <string name="login_tagline">Control Operativo Real-time</string>
+    <string name="login_title">Iniciar sesión</string>
+    <string name="login_subtitle">Bienvenido al turno</string>
+    <string name="login_email_hint">Correo</string>
+    <string name="login_password_hint">Contraseña</string>
+    <string name="login_select_operario">Operario</string>
+    <string name="login_email_selected">Correo: %1$s</string>
+    <string name="login_email_invalid">Correo incompleto o inválido. Debe incluir @ y dominio (ej. .com).</string>
+    <string name="login_gestor_link">¿Eres gestor del sistema? Toca aquí</string>
+    <string name="login_button">Iniciar sesión</string>
+    <string name="login_retry">Reintentar</string>
+    <string name="login_footer">v1.0 · CORA Operativa</string>
+    <string name="login_fields_required">Completa correo y contraseña</string>
+    <string name="zona_pregunta_limpia">¿El área quedó limpia?</string>
+    <string name="zona_hint_almacenamiento">La foto se guarda en el teléfono y, con internet, se envía al gestor en Evidencias.</string>
+    <string name="zona_terminar_enviar">Terminar y enviar</string>
+    <string name="zona_retomar_foto">Retomar foto</string>
+    <string name="zona_tomar_foto_final">Tomar foto final</string>
+    <string name="zona_guardando">Enviando evidencia…</string>
+    <string name="zona_completada_titulo">Zona completada</string>
+    <string name="zona_enviado_gestor">Enviado al gestor. Revisa en cora-web → Evidencias.</string>
+    <string name="zona_guardado_local">Guardado en el teléfono. Se subirá al gestor cuando haya internet.</string>
+    <string name="zona_espera_guardado">Espera a que termine de guardar</string>
+    <string name="zona_volver_turno">Regresar a zonas</string>
+    <string name="zona_completada_regreso">Zona guardada. Elige otra sección.</string>
+</resources>

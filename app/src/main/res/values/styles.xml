@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Widget.Cora.TextInputEditText" parent="Widget.MaterialComponents.TextInputEditText.FilledBox">
+        <item name="android:textColor">@color/colorInputText</item>
+        <item name="android:textColorHint">@color/colorInputHint</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="Widget.Cora.TextInputLayout" parent="Widget.MaterialComponents.TextInputLayout.FilledBox">
+        <item name="hintTextColor">@color/colorInputHint</item>
+        <item name="android:textColorHint">@color/colorInputHint</item>
+        <item name="boxBackgroundColor">@color/colorInputFill</item>
+        <item name="boxStrokeColor">@color/login_input_stroke</item>
+        <item name="startIconTint">@color/colorInputHint</item>
+        <item name="endIconTint">@color/colorInputHint</item>
+    </style>
+</resources>
